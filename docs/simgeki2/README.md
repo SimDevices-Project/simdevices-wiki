@@ -63,6 +63,7 @@
 ### 摇杆
 
 - [更换摇杆帽](simgeki2/maintenance/joystick/replacecap)
+- [更换摇杆](simgeki2/maintenance/joystick/replacejoystick)
 
 ## 连接到游戏
 
