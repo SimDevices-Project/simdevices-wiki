@@ -32,15 +32,15 @@
 
 ![拆下固定摇杆总成的四颗 M4×8 螺丝](./imgs/replacejoystick/04-unscrew-joystick.png ':size=256')
 
-将整个旧摇杆从原安装位置移出。
+托住总成，先略向下放，使其离开安装面。将总成下部向设备前侧轻倾，保持杆轴通过上板开孔，再沿杆轴方向斜向下移出维护窗。
 
-![移出整个旧摇杆](./imgs/replacejoystick/04-remove-joystick.png ':size=256')
+![移出整个旧摇杆](./imgs/replacejoystick/04-remove-joystick.png?v=c45c281 ':size=256')
 
 ## 5. 装入新摇杆
 
-将新摇杆按原来的方向放入安装位置，对齐四个固定孔。
+按拆出的逆序装入新摇杆：先将杆轴斜向上送入原开孔，再扶正总成，上推至原安装面，并对齐四个固定孔。
 
-![放入新摇杆并对齐固定孔](./imgs/replacejoystick/05-insert-joystick.png ':size=256')
+![放入新摇杆并对齐固定孔](./imgs/replacejoystick/05-insert-joystick.png?v=88a9fbe ':size=256')
 
 保持摇杆总成位置，装回四颗 M4×8 圆头内六角螺丝并拧紧。
 
