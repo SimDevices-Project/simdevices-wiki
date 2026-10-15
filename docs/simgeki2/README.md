@@ -13,6 +13,7 @@
 ### SimGEKI 2 产品介绍
 
 - [SimGEKI 2 简介](simgeki2/manual/intro/)
+- [SimGEKI 2 产品页面](https://simdevices.bysb.net/products/simgeki-2/)
 - [随附配件说明](simgeki2/manual/accessories/)
 
 ### 基本配置
@@ -24,7 +25,7 @@
 ### 其他配置
 
 - [更新固件](simgeki2/configs/update-firmware/)
-- 摇杆阻尼调节
+- [摇杆阻尼调节](simgeki2/maintenance/joystick/adjustdamping)
 
 ## 故障排除
 
@@ -72,4 +73,4 @@
 ### オンゲキ
 
 - [连接到「オンゲキ」](simgeki2/configs/game-ongeki/)
-- 常见问题
+- [常见问题](simgeki2/configs/game-ongeki/faq)

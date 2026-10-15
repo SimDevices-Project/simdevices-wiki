@@ -19,9 +19,9 @@
 - SimPad 2
 - SimPad Nano
 - SimPad 2 周年版
-- SimPad 2 入门版
+- SimPad 2 Lite
 - SimPad Nano 周年版
-- SimPad 2 磁
+- SimPad 2 Magnet
 
 ### 街机风格游戏控制器
 

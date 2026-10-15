@@ -38,6 +38,15 @@
         subMaxLevel: 4,
         themeColor: '#0099FF',
         name: 'SimDevices Wiki',
+        nameLink: { '/en-us/': '#/en-us/', '/': '#/' },
+        alias: {
+          '/en-us/(?:.*/)?_sidebar\\.md': '/en-us/_sidebar.md',
+          '/en-us/(?:.*/)?_navbar\\.md': '/en-us/_navbar.md',
+          '/en-us/(?:.*/)?_footer\\.md': '/en-us/_footer.md',
+          '/(?:.*/)?_sidebar\\.md': '/_sidebar.md',
+          '/(?:.*/)?_navbar\\.md': '/_navbar.md',
+          '/(?:.*/)?_footer\\.md': '/_footer.md',
+        },
         repo: 'https://github.com/SimDevices-Project/simdevices-wiki',
         mermaidConfig: {
           querySelector: '.mermaid',
@@ -67,6 +76,7 @@
     <script src="./static/plugins/search.min.js"></script>
     <script src="./static/plugins/docsify-footer.min.js"></script>
     <script src="./static/plugins/zoom-image.min.js"></script>
+    <script src="./static/plugins/language-switcher.js"></script>
     <script>
       if (typeof navigator.serviceWorker !== 'undefined') {
         navigator.serviceWorker.register('sw.js')
