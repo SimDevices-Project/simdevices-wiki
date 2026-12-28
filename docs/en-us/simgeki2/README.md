@@ -1,6 +1,6 @@
 # SimGEKI 2
 
-[SimGEKI 2 product overview](https://simdevices.bysb.net/products/simgeki-2/)
+This page provides product information about SimGEKI 2.
 
 > Search for group number 811740405 on QQ to join the discussion or ask questions.
 
@@ -12,7 +12,8 @@ Follow the quick start guide to install and configure your device and start usin
 
 ### About SimGEKI 2
 
-- [Introduction to SimGEKI 2](/en-us/simgeki2/manual/intro/)
+- [Overview](https://simdevices.bysb.net/products/simgeki-2/)
+- [Specifications](/en-us/simgeki2/manual/intro/)
 - [Included accessories](/en-us/simgeki2/manual/accessories/)
 
 ### Basic configuration

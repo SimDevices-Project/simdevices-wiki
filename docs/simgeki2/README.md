@@ -1,6 +1,6 @@
 # SimGEKI 2
 
-[SimGEKI 2 产品概览](https://simdevices.bysb.net/products/simgeki-2/)
+本页为您提供 SimGEKI 2 相关产品信息。
 
 > 可以在QQ搜索群号 811740405 进行交流与询问。
 
@@ -12,7 +12,8 @@
 
 ### SimGEKI 2 产品介绍
 
-- [SimGEKI 2 简介](simgeki2/manual/intro/)
+- [概览](https://simdevices.bysb.net/products/simgeki-2/)
+- [参数](simgeki2/manual/intro/)
 - [随附配件说明](simgeki2/manual/accessories/)
 
 ### 基本配置
